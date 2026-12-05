@@ -21,10 +21,12 @@
 - [x] Shift directions toward pygame ('@Tucker')
 - [x] Search for and clone/fork related existing Python repository to the team (`@Tucker`)
 - [x] Create main py based off fork (`@Tucker`)
-- [x] Run existing codebase locally and document setup steps or errors encountered (`@Tucker`)
+- [ ] Run existing codebase locally and document setup steps or errors encountered (`@Tucker`)
 - [x] Personalize the pngs (`@Tucker`)
-- [x] Update code to run on Mac
-- [x] Test core functionality and fix bugs (`@Tucker`)
+- [x] Update code to run on Mac (`@Tucker`)
+- [ ] Fix issues with updated photos (`@Tucker`) #The code struggles to run on the current python system and is requesting an older model
+- [ ] Test core functionality and fix bugs (`@Tucker`)
+
 
 ---
 
