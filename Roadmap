@@ -23,7 +23,8 @@
 - [x] Create main py based off fork (`@Tucker`)
 - [x] Run existing codebase locally and document setup steps or errors encountered (`@Tucker`)
 - [x] Personalize the pngs (`@Tucker`)
-- [ ] Test core functionality and fix bugs (`@Tucker`)
+- [x] Update code to run on Mac
+- [x] Test core functionality and fix bugs (`@Tucker`)
 
 ---
 
