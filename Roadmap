@@ -12,8 +12,8 @@
 - [x] Create and commit initial `README.md` (`@Tucker`)
 
 ## Codebase Evaluation Findings
-* **What works well:** [Note useful libraries, clean functions, or data structures you plan to reuse]
-* **Issues / Limitations:** [Note missing dependencies, outdated syntax, or errors you had to fix to get it running]
+* **What works well:** [Smooth gameplay and response to controls]
+* **Issues / Limitations:** [Difficult to get all the files to be read by the code (most likely a coder error)]
 
 ---
 
@@ -29,5 +29,5 @@
 
 ## Sprint 3: Refinement, Testing & Presentation
 - [ ] Conduct end-to-end testing with sample inputs (`@Tucker`)
-- [ ] Finalize documentation and usage instructions in `README.md` (`@Tucker`)
+- [x] Finalize documentation and usage instructions in `README.md` (`@Tucker`)
 - [ ] Prepare final project presentation/demo (`@Tucker`)
